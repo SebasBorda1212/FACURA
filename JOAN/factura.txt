@@ -1,0 +1,18 @@
+FACTURA DE COMPRA
+-------------------------
+Producto 1 - $5000
+Producto 2 - $8000
+Producto 3 - $12000
+Producto 4 - $3000
+Producto 5 - $15000
+Producto 6 - $7000
+Producto 7 - $9500
+Producto 8 - $10000
+Producto 9 - $6000
+Producto 10 - $20000
+-------------------------
+Subtotal: $95500
+IVA (19%): $18145
+TOTAL A PAGAR: $113645
+-------------------------
+Gracias por su compra
